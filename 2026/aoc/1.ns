@@ -1,0 +1,7 @@
+n = "1.txt".read.nums
+
+# pt1
+println: ((n.counts.items.sortby: {-_2}){_1}.take: 3)/*
+
+# pt2
+println: ((n.counts.items.sortby: {_2}){_1}.take: 3)/*

@@ -1,0 +1,4 @@
+trans = {"r" => 0; "o"=>1; "y"=>2; "g"=>3; "b"=>4; "v"=>5 }
+compute [] curr = curr
+compute arr curr = compute: arr@1.., ((arr@0 - curr + 1) % 6)
+println: "2.txt".read {trans} {compute: _, 0}
